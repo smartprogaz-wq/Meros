@@ -1,0 +1,6 @@
+{
+  "name": "TARIX ILM",
+  "description": "O‘zbekiston va Markaziy Osiyoning buyuk hukmdorlari, mutafakkirlari va mumtoz g‘azallari haqida professional tarixiy ma’lumotlar portali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
